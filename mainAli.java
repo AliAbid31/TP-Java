@@ -8,7 +8,7 @@ public class mainAli {
         System.out.println("Farm created: " + farm.getName() + " (ID=" + farm.getFarmId() + ")\n");
  
         CropZone cropZone = new CropZone("CZ-01", "North Crop Field");
-        LivestockZone livestockZone = new LivestockZone("LZ-01", "East Livestock Area");
+        LivestockZone livestockZone = new LivestockZone("LZ-01", "East Livestock Area", AnimalType.RUMINANT);
         AquacultureZone aquaZone = new AquacultureZone("AZ-01", "South Aquaculture Tank");
  
         System.out.println(farm.addZone(cropZone));
